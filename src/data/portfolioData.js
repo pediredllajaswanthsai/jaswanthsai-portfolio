@@ -22,7 +22,7 @@ export const profile = {
     email: 'pediredllajaswanthsai@gmail.com',
     phone: '+91 9160245233',
     phoneHref: '+919160245233',
-    linkedin: 'https://www.linkedin.com/in/pediredlla-jaswanth-sai/',
+    linkedin: 'https://www.linkedin.com/in/pediredlla-jaswanth-sai-/',
     github: 'https://github.com/pediredllajaswanthsai',
   },
 }
